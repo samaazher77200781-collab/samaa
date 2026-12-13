@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bridal Gallery Wedding Dress</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bridal Gallery</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="#cart">Cart (<span id="count">0</span>)</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Find Your Dream Wedding Dress</h2>
+    <p>Elegant dresses for your special day</p>
+    <button id="bookBtn">Book Appointment</button>
+  </section>
+
+  <section id="dresses">
+    <h2>Our Collection</h2>
+    <div class="filters">
+      <button data-type="all">All</button>
+      <button data-type="classic">Classic</button>
+      <button data-type="modern">Modern</button>
+    </div>
+    <div class="cards">
+      <div class="card" data-type="modern">
+        <img src="dress1.jpeg" alt="Lace Mermaid">
+        <h3>Lace Mermaid</h3><p>$1100</p>
+        <button class="add" data-name="Lace Mermaid" data-price="1100">Add to Cart</button>
+      </div>
+      <div class="card" data-type="classic">
+        <img src="dress2.jpeg" alt="High Neck Princess">
+        <h3>High Neck Princess</h3><p>$1300</p>
+        <button class="add" data-name="High Neck Princess" data-price="1300">Add to Cart</button>
+      </div>
+      <div class="card" data-type="classic">
+        <img src="dress3.jpeg" alt="Royal Off Shoulder">
+        <h3>Royal Off Shoulder</h3><p>$1500</p>
+        <button class="add" data-name="Royal Off Shoulder" data-price="1500">Add to Cart</button>
+      </div>
+      <div class="card" data-type="modern">
+        <img src="dress4.jpeg" alt="Crystal Ball Gown">
+        <h3>Crystal Ball Gown</h3><p>$1800</p>
+        <button class="add" data-name="Crystal Ball Gown" data-price="1800">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cartList"></ul>
+    <p id="total"></p>
+    <button id="clearBtn">Clear Cart</button>
+  </section>
+
+  <footer><p>© 2026 Bridal Gallery Wedding Dress</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
